@@ -1,0 +1,12 @@
+# Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+本仓库的研究文本、论文与图表（README.md、docs/、evidence/ 中的说明文档）采用
+[Creative Commons Attribution 4.0 International](https://creativecommons.org/licenses/by/4.0/) 许可。
+
+您可以自由地：分享、复制、改编本作品，用于任何目的，包括商业用途，只要：
+
+- **署名**：适当标明出处（作者 DSM93721，链接到本仓库），并说明是否做了修改。
+
+完整许可文本：https://creativecommons.org/licenses/by/4.0/legalcode
+
+代码（evidence/ 中的 *.py / *.java / *.ps1）随附各自原始许可；其中 DavidNHill 相关为 MIT（见 NOTICE.md）。
