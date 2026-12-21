@@ -14,6 +14,7 @@ SweepMind 是一个「精确概率 + 约束闭包 + anytime-POMDP 规划 + 小 M
 | [docs/REPORT_zh.md](docs/REPORT_zh.md) | **研究报告（中文）**：决定性同盘对照 + 3BV/效率 + 信息论天花板 |
 | [docs/REPORT_en.md](docs/REPORT_en.md) | Research report (English) |
 | [docs/PAPER.md](docs/PAPER.md) | **论文**（formal research paper） |
+| [docs/EVALUATION.md](docs/EVALUATION.md) | **终期评估**：外部检索坐标 + 水平评测 + 诚实边界 |
 | [evidence/](evidence/) | 可复现证据：配对 McNemar 表、DavidNHill 逐盘结果、实验脚本、Arbiter 测试说明 |
 
 ## 两个仓库怎么分工（互通）
