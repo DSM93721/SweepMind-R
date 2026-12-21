@@ -6,6 +6,8 @@ SweepMind 是一个「精确概率 + 约束闭包 + anytime-POMDP 规划 + 小 M
 在 Minesweeper Arbiter 0.52.3 上实机验证。本仓库是**研究侧**：保存关键发现、决定性对照实验、
 论文与全部可复现证据，与「模型代码侧」的 `SweepMind-v17` 互补。
 
+> 🎮 **在线试玩**：[扫雷引擎（游戏引擎 + SweepMind AI · 实时概率 + 白话解释）](https://dsm93721.github.io/SweepMind-v17/play/) · 📺 [回放 Demo](https://dsm93721.github.io/SweepMind-v17/demo/)
+
 ## 本仓库有什么（目录导航）
 
 | 路径 | 内容 |
